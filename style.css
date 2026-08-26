@@ -1,0 +1,52 @@
+html {
+    margin: 0;
+}
+
+body {
+    margin: 0;
+}
+
+.canvas {
+    margin: 100px auto;
+    width: 80%;
+    text-align: center;
+}
+
+.color-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.button {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#lightpink {
+    background: lightpink;
+}
+
+#lightblue {
+    background: lightblue;
+}
+
+#lightgreen {
+    background: lightgreen;
+}
+
+#lightsalmon {
+    background: lightsalmon;
+}
+
+#reset {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border: 2px solid black;
+    font-size: 24px;
+    cursor: pointer;
+}
